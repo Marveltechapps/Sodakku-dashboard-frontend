@@ -80,7 +80,7 @@ export function SortableList<T>({
             className={`
               flex min-w-0 max-w-full items-center gap-2 rounded-lg border bg-white p-2 pr-3 transition
               ${isDragging ? 'opacity-50' : ''}
-              ${isOver ? 'border-[#034703] ring-1 ring-[#034703]' : 'border-[#e4e4e7]'}
+              ${isOver ? 'border-[#A12702] ring-1 ring-[#A12702]' : 'border-[#e4e4e7]'}
               ${itemClassName}
             `}
           >

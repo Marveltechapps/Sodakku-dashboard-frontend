@@ -982,7 +982,7 @@ export function CustomerAppHome({ onDataChange, hideTitle, activeTab: controlled
                         <input
                           type="radio"
                           name="banner-selection-mode"
-                          className="accent-[#034703]"
+                          className="accent-[#A12702]"
                           checked={(formData.bannerSelectionMode as string) !== 'multiple'}
                           onChange={() => {
                             const rows = (formData.bannerIds as string[]) ?? [''];
@@ -996,7 +996,7 @@ export function CustomerAppHome({ onDataChange, hideTitle, activeTab: controlled
                         <input
                           type="radio"
                           name="banner-selection-mode"
-                          className="accent-[#034703]"
+                          className="accent-[#A12702]"
                           checked={(formData.bannerSelectionMode as string) === 'multiple'}
                           onChange={() => {
                             const rows = (formData.bannerIds as string[]) ?? [''];
@@ -1162,7 +1162,7 @@ export function CustomerAppHome({ onDataChange, hideTitle, activeTab: controlled
                   {editingId && bannerFormStep === 3 && (
                     <button
                       type="button"
-                      className="text-[#034703] underline font-medium"
+                      className="text-[#A12702] underline font-medium"
                       onClick={() => setBannerFormStep(1)}
                     >
                       Edit type / presentation
@@ -1212,7 +1212,7 @@ export function CustomerAppHome({ onDataChange, hideTitle, activeTab: controlled
                         <input
                           type="radio"
                           name="banner-presentation"
-                          className="accent-[#034703]"
+                          className="accent-[#A12702]"
                           checked={(formData.presentationMode as string) !== 'carousel'}
                           onChange={() => setFormData({ ...formData, presentationMode: 'single' })}
                         />
@@ -1222,7 +1222,7 @@ export function CustomerAppHome({ onDataChange, hideTitle, activeTab: controlled
                         <input
                           type="radio"
                           name="banner-presentation"
-                          className="accent-[#034703]"
+                          className="accent-[#A12702]"
                           checked={(formData.presentationMode as string) === 'carousel'}
                           onChange={() => setFormData({ ...formData, presentationMode: 'carousel' })}
                         />
@@ -1246,7 +1246,7 @@ export function CustomerAppHome({ onDataChange, hideTitle, activeTab: controlled
                     <label className="flex items-center gap-2 text-sm cursor-pointer">
                       <input
                         type="checkbox"
-                        className="accent-[#034703]"
+                        className="accent-[#A12702]"
                         checked={formData.isNavigable !== false}
                         onChange={(e) => setFormData({ ...formData, isNavigable: e.target.checked })}
                       />
@@ -1455,7 +1455,7 @@ export function CustomerAppHome({ onDataChange, hideTitle, activeTab: controlled
                               <label className="flex items-center gap-2 text-xs cursor-pointer">
                                 <input
                                   type="checkbox"
-                                  className="accent-[#034703]"
+                                  className="accent-[#A12702]"
                                   checked={item.isNavigable !== false}
                                   onChange={(e) => {
                                     const next = [...((formData.contentItems as BannerContentItem[]) ?? [])];

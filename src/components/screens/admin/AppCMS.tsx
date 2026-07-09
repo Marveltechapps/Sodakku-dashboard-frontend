@@ -274,7 +274,7 @@ export function AppCMS({ onEditContent }: AppCMSProps) {
               <div className="relative rounded-t-xl overflow-hidden mb-0">
                 {/* Hero area: green bg + optional video placeholder */}
                 <div
-                  className="w-full h-[180px] bg-[#034703] flex items-center justify-center"
+                  className="w-full h-[180px] bg-[#A12702] flex items-center justify-center"
                   style={{ minHeight: '180px' }}
                 >
                   {config?.heroVideoUrl ? (
@@ -387,7 +387,7 @@ export function AppCMS({ onEditContent }: AppCMSProps) {
                               <div
                                 key={i}
                                 className={`w-2 h-2 rounded-full ${
-                                  i === 0 ? 'bg-[#034703] w-4' : 'bg-[#BABABA]'
+                                  i === 0 ? 'bg-[#A12702] w-4' : 'bg-[#BABABA]'
                                 }`}
                               />
                             ))}
@@ -436,7 +436,7 @@ export function AppCMS({ onEditContent }: AppCMSProps) {
                                 <p className="text-[10px] truncate px-1 py-0.5 text-[#18181b]">
                                   {p.name ?? 'Product'}
                                 </p>
-                                <p className="text-[10px] text-[#034703] font-medium px-1 pb-1">
+                                <p className="text-[10px] text-[#A12702] font-medium px-1 pb-1">
                                   ₹{typeof p.price === 'number' ? p.price : '—'}
                                 </p>
                               </div>
@@ -558,7 +558,7 @@ export function AppCMS({ onEditContent }: AppCMSProps) {
                                 <span className="text-[10px] font-medium text-[#18181b] truncate block">
                                   {(l.title ?? l.name) ?? 'Lifestyle'}
                                 </span>
-                                <span className="text-[9px] text-[#034703]">
+                                <span className="text-[9px] text-[#A12702]">
                                   Explore Now
                                 </span>
                               </div>

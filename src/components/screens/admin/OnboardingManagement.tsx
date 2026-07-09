@@ -492,7 +492,7 @@ function PhonePreview({
       <div className="flex flex-col h-full">
         {/* Image area */}
         <div
-          className="relative flex-1 bg-[#034703] flex items-center justify-center overflow-hidden"
+          className="relative flex-1 bg-[#A12702] flex items-center justify-center overflow-hidden"
           style={{ minHeight: height * 0.55 }}
         >
           {s.imageUrl ? (
@@ -532,7 +532,7 @@ function PhonePreview({
                 onClick={() => onChangeIndex(idx)}
                 className={`rounded-full transition-all ${
                   idx === currentIndex
-                    ? 'bg-[#034703] w-5 h-2'
+                    ? 'bg-[#A12702] w-5 h-2'
                     : 'bg-[#d4d4d8] w-2 h-2 hover:bg-[#a1a1aa]'
                 }`}
               />
@@ -552,7 +552,7 @@ function PhonePreview({
               <button
                 onClick={() => onChangeIndex(Math.min(screens.length - 1, currentIndex + 1))}
                 disabled={currentIndex === screens.length - 1}
-                className="text-xs font-medium text-[#034703] hover:text-[#023602] disabled:opacity-30 flex items-center gap-0.5"
+                className="text-xs font-medium text-[#A12702] hover:text-[#023602] disabled:opacity-30 flex items-center gap-0.5"
               >
                 Next <ChevronRight className="h-3 w-3" />
               </button>

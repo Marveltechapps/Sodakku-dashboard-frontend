@@ -7,7 +7,7 @@ interface DashboardBrand {
 }
 
 export const DASHBOARD_BRANDS: Record<DashboardId, DashboardBrand> = {
-  darkstore:  { initial: 'D', label: 'Darkstore',   colors: ['#3B82F6', '#5289CD'] },
+  darkstore:  { initial: 'D', label: 'Darkstore',   colors: ['#3B82F6', '#A12702'] },
   production: { initial: 'P', label: 'Production',  colors: ['#16A34A', '#0D9488'] },
   merch:      { initial: 'M', label: 'Merch',       colors: ['#7C3AED', '#9333EA'] },
   rider:      { initial: 'R', label: 'Rider',       colors: ['#F97316', '#EA580C'] },

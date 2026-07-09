@@ -163,7 +163,7 @@ export function Sidebar({ activeTab, setActiveTab, onLogout, mobileOpen, onMobil
         {/* Brand + collapse */}
         <div className="p-4 border-b border-[#1F2937] flex items-center justify-between gap-2">
           <div className="flex items-center gap-2 min-w-0">
-            <div className="w-8 h-8 rounded-lg bg-[#5289CD] flex items-center justify-center text-white font-bold text-sm shrink-0">
+            <div className="w-8 h-8 rounded-lg bg-[#A12702] flex items-center justify-center text-white font-bold text-sm shrink-0">
               S
             </div>
             <div className="darkstore-sidebar-label min-w-0">

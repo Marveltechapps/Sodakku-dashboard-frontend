@@ -2,20 +2,24 @@
 
 :root {
   --font-size: 16px;
+  --brand-primary: #A12702;
+  --brand-accent: #F3E008;
+  --brand-accent-soft: #FEF9B8;
+  --brand-primary-dark: #6F1C01;
   --background: #ffffff;
   --foreground: oklch(0.145 0 0);
   --card: #ffffff;
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: #030213;
-  --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.95 0.0058 264.53);
-  --secondary-foreground: #030213;
+  --primary: var(--brand-primary);
+  --primary-foreground: #ffffff;
+  --secondary: var(--brand-accent);
+  --secondary-foreground: var(--brand-primary);
   --muted: #ececf0;
   --muted-foreground: #717182;
-  --accent: #e9ebef;
-  --accent-foreground: #030213;
+  --accent: var(--brand-accent-soft);
+  --accent-foreground: var(--brand-primary);
   --destructive: #d4183d;
   --destructive-foreground: #ffffff;
   --border: rgba(0, 0, 0, 0.1);
@@ -33,10 +37,10 @@
   --radius: 0.625rem;
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: #030213;
+  --sidebar-primary: var(--brand-primary);
   --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-accent: var(--brand-accent-soft);
+  --sidebar-accent-foreground: var(--brand-primary);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
 }
@@ -182,6 +186,134 @@
 
 html {
   font-size: var(--font-size);
+}
+
+/* Brand palette override for legacy Tailwind color utilities used across dashboards. */
+[class^="text-green-"],
+[class*=" text-green-"],
+[class^="text-emerald-"],
+[class*=" text-emerald-"],
+[class^="text-blue-"],
+[class*=" text-blue-"],
+[class^="text-sky-"],
+[class*=" text-sky-"],
+[class^="text-cyan-"],
+[class*=" text-cyan-"],
+[class^="text-indigo-"],
+[class*=" text-indigo-"],
+[class^="text-purple-"],
+[class*=" text-purple-"],
+[class^="text-violet-"],
+[class*=" text-violet-"],
+[class^="text-orange-"],
+[class*=" text-orange-"],
+[class^="text-amber-"],
+[class*=" text-amber-"],
+[class^="text-yellow-"],
+[class*=" text-yellow-"] {
+  color: var(--brand-primary) !important;
+}
+
+[class^="bg-green-"],
+[class*=" bg-green-"],
+[class^="bg-emerald-"],
+[class*=" bg-emerald-"],
+[class^="bg-blue-"],
+[class*=" bg-blue-"],
+[class^="bg-sky-"],
+[class*=" bg-sky-"],
+[class^="bg-cyan-"],
+[class*=" bg-cyan-"],
+[class^="bg-indigo-"],
+[class*=" bg-indigo-"],
+[class^="bg-purple-"],
+[class*=" bg-purple-"],
+[class^="bg-violet-"],
+[class*=" bg-violet-"],
+[class^="bg-orange-"],
+[class*=" bg-orange-"],
+[class^="bg-amber-"],
+[class*=" bg-amber-"],
+[class^="bg-yellow-"],
+[class*=" bg-yellow-"] {
+  background-color: var(--brand-accent) !important;
+  color: var(--brand-primary) !important;
+}
+
+[class^="border-green-"],
+[class*=" border-green-"],
+[class^="border-emerald-"],
+[class*=" border-emerald-"],
+[class^="border-blue-"],
+[class*=" border-blue-"],
+[class^="border-sky-"],
+[class*=" border-sky-"],
+[class^="border-cyan-"],
+[class*=" border-cyan-"],
+[class^="border-indigo-"],
+[class*=" border-indigo-"],
+[class^="border-purple-"],
+[class*=" border-purple-"],
+[class^="border-violet-"],
+[class*=" border-violet-"],
+[class^="border-orange-"],
+[class*=" border-orange-"],
+[class^="border-amber-"],
+[class*=" border-amber-"],
+[class^="border-yellow-"],
+[class*=" border-yellow-"] {
+  border-color: var(--brand-primary) !important;
+}
+
+[class^="hover:text-green-"]:hover,
+[class*=" hover:text-green-"]:hover,
+[class^="hover:text-emerald-"]:hover,
+[class*=" hover:text-emerald-"]:hover,
+[class^="hover:text-blue-"]:hover,
+[class*=" hover:text-blue-"]:hover,
+[class^="hover:text-sky-"]:hover,
+[class*=" hover:text-sky-"]:hover,
+[class^="hover:text-cyan-"]:hover,
+[class*=" hover:text-cyan-"]:hover,
+[class^="hover:text-indigo-"]:hover,
+[class*=" hover:text-indigo-"]:hover,
+[class^="hover:text-purple-"]:hover,
+[class*=" hover:text-purple-"]:hover,
+[class^="hover:text-violet-"]:hover,
+[class*=" hover:text-violet-"]:hover,
+[class^="hover:text-orange-"]:hover,
+[class*=" hover:text-orange-"]:hover,
+[class^="hover:text-amber-"]:hover,
+[class*=" hover:text-amber-"]:hover,
+[class^="hover:text-yellow-"]:hover,
+[class*=" hover:text-yellow-"]:hover {
+  color: var(--brand-primary-dark) !important;
+}
+
+[class^="hover:bg-green-"]:hover,
+[class*=" hover:bg-green-"]:hover,
+[class^="hover:bg-emerald-"]:hover,
+[class*=" hover:bg-emerald-"]:hover,
+[class^="hover:bg-blue-"]:hover,
+[class*=" hover:bg-blue-"]:hover,
+[class^="hover:bg-sky-"]:hover,
+[class*=" hover:bg-sky-"]:hover,
+[class^="hover:bg-cyan-"]:hover,
+[class*=" hover:bg-cyan-"]:hover,
+[class^="hover:bg-indigo-"]:hover,
+[class*=" hover:bg-indigo-"]:hover,
+[class^="hover:bg-purple-"]:hover,
+[class*=" hover:bg-purple-"]:hover,
+[class^="hover:bg-violet-"]:hover,
+[class*=" hover:bg-violet-"]:hover,
+[class^="hover:bg-orange-"]:hover,
+[class*=" hover:bg-orange-"]:hover,
+[class^="hover:bg-amber-"]:hover,
+[class*=" hover:bg-amber-"]:hover,
+[class^="hover:bg-yellow-"]:hover,
+[class*=" hover:bg-yellow-"]:hover {
+  background-color: var(--brand-accent-soft) !important;
+  color: var(--brand-primary) !important;
 }
 
 /* Vendor Profile Animations */

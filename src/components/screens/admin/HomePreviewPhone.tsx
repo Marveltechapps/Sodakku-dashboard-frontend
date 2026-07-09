@@ -69,7 +69,7 @@ function EditLink({ onClick, label }: { onClick: () => void; label?: string }) {
     <button
       type="button"
       onClick={(e) => { e.preventDefault(); e.stopPropagation(); onClick(); }}
-      className="inline-flex items-center gap-0.5 text-[10px] text-[#034703] hover:underline focus:outline-none"
+      className="inline-flex items-center gap-0.5 text-[10px] text-[#A12702] hover:underline focus:outline-none"
       aria-label={label ?? 'Edit'}
     >
       <Pencil className="w-3 h-3" />
@@ -142,10 +142,10 @@ export function HomePreviewPhone({
       >
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-24 h-6 bg-[#27272a] rounded-b-xl z-10" />
         <div className="overflow-y-auto pt-6 px-0 pb-4 flex flex-col min-h-[600px] max-h-[70vh]">
-          {/* Top section – hero + overlay (app: VIDEO_CONTAINER_HEIGHT 400, green #034703, padding 14/17/20) */}
+          {/* Top section – hero + overlay (app: VIDEO_CONTAINER_HEIGHT 400, green #A12702, padding 14/17/20) */}
           <div className="relative rounded-t-xl overflow-hidden mb-0">
             <div
-              className="w-full bg-[#034703] flex items-center justify-center"
+              className="w-full bg-[#A12702] flex items-center justify-center"
               style={{ minHeight: '273px' }}
             >
               {config?.heroVideoUrl ? (
@@ -237,7 +237,7 @@ export function HomePreviewPhone({
                             style={{
                               width: i === 0 ? 16 : 8,
                               height: 8,
-                              backgroundColor: i === 0 ? '#034703' : '#BABABA',
+                              backgroundColor: i === 0 ? '#A12702' : '#BABABA',
                             }}
                           />
                         ))}
@@ -268,7 +268,7 @@ export function HomePreviewPhone({
                             )}
                           </div>
                           <p className="text-[10px] truncate px-1 py-0.5 text-[#18181b]">{p.name ?? 'Product'}</p>
-                          <p className="text-[10px] text-[#034703] font-medium px-1 pb-1">₹{typeof p.price === 'number' ? p.price : '—'}</p>
+                          <p className="text-[10px] text-[#A12702] font-medium px-1 pb-1">₹{typeof p.price === 'number' ? p.price : '—'}</p>
                         </div>
                       ))}
                     </div>
@@ -338,7 +338,7 @@ export function HomePreviewPhone({
                           </div>
                           <div className="px-1.5 py-1 bg-white/90">
                             <span className="text-[10px] font-medium text-[#18181b] truncate block">{(l.title ?? l.name) ?? 'Lifestyle'}</span>
-                            <span className="text-[9px] text-[#034703]">Explore Now</span>
+                            <span className="text-[9px] text-[#A12702]">Explore Now</span>
                           </div>
                         </div>
                       ))}
